@@ -1,4 +1,4 @@
-### > Tienes que hacer que ocurra-Denis Diderot.
+Tienes que hacer que ocurra-Denis Diderot.
 Cuanto más hacemos, más podemos hacer-William Hazlitt.
 Nos convertimos en lo que pensamos-Earl Nightingale.
 Cualquier cosa que la mente del hombre puede concebir y creer, puede ser conseguida-Napoleon Hill.
