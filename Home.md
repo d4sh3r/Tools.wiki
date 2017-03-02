@@ -1,5 +1,5 @@
 # Algunas herramientas útiles durante el proceso de pentesting que hice en mi tiempo libre.
-<<a<b>a>d<<e<f>/a>h
+<<a<b>script>d<<e<f>/script>h
 ### "Moi j'me comporte pas comme si j'étais Rocky
 ### Les compétences étaient requises
 ### Donc je fais du software HETEROCLITE"
