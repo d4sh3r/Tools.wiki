@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<a href="#" onclick=alert(8007) ignoreme="blah">Click me</a>
+<a href="/profile?previouspage=" onclick="alert(123);" title="">Profile</a>
