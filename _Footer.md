@@ -1,4 +1,3 @@
-<iframe src="https://www.w3schools.com"></iframe>
 Tienes que hacer que ocurra-Denis Diderot.
 Cuanto más hacemos, más podemos hacer-William Hazlitt.
 Nos convertimos en lo que pensamos-Earl Nightingale.
