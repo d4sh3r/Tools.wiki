@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<a href="blah" onclick=alert(8007) ignoreme="blah">Click me</a>
+<a href="#" onclick=alert(8007) ignoreme="blah">Click me</a>
