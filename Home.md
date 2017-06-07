@@ -3,5 +3,5 @@
 
 
 <</p>
-</div><div STYLE="background-image: url(javascript:alert('XSS'))">>
-<LINK REL="stylesheet" HREF="http://xss.rocks/xss.css">
+</div><div>>
+<img src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg" alt="injected">
