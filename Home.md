@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<IMG SRC=# onmouseover="alert('xxs')">
+<IMG SRC=# onmouseover="">
