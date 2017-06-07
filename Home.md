@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<img src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg" alt="injected" title="jav&#x09;ascript:alert('XSS');">
+<img src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg" alt="injected" title="javascript:alert('XSS');">
