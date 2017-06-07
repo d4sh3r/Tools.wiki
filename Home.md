@@ -4,4 +4,7 @@
 
 <</p>
 </div><div>>
-<a href="https://requestb.in/w750b9w7">XSS</a>
+<A »
+HREF="javascript:document.lo »
+cation='http://www.google.co »
+m/'">XSS</A>
