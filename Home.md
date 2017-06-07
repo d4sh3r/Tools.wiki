@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<img src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jp" alt="hacked" height="42" width="42">
+<IMG SRC="javascript:alert('XSS');">
