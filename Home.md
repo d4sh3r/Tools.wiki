@@ -4,4 +4,8 @@
 
 <</p>
 </div><div>>
-<h1>hacked by d4sher<h1>
+<script>
+function myFunction() {
+    alert("hacked by d4sher");
+}
+</script>
