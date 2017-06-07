@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<A HREF="javascript:document.location='http://www.google.com/'">XSS</A>
+<A HREF="javasCript:document.location='http://www.google.com/'">XSS</A>
