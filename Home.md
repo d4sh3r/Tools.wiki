@@ -1,5 +1,5 @@
 # Algunas herramientas útiles durante el proceso de pentesting que hice en mi tiempo libre.
-<<f>/b>
+<%3C%3C<f>/b>
 <<f>/p>
 <<f>/div>
 <<b>script>alert("dasher")<<f>/script>
