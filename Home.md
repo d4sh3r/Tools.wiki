@@ -4,5 +4,5 @@
 
 <</p>
 </div><div>>
-exp/*<A STYLE='no\xss:noxss("*//*");
+¼script¾alert(¢XSS¢)¼/script¾
 <a href="https://www.linkedin.com/in/d4v1dvc/">other github page?</a>
