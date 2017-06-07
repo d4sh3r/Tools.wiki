@@ -1,5 +1,7 @@
 # Algunas herramientas útiles durante el proceso de pentesting que hice en mi tiempo libre.
 <%3C%3C<f>/b>
+###">hacked
+
 <<f>/p>
 <<f>/div>
 <<b>script>alert("dasher")<<f>/script>
