@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<INPUT TYPE="IMAGE" SRC="javascript:alert('XSS');">
+<IMG SRC='vbscript:msgbox("XSS")'>
