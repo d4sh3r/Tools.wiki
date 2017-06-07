@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<a name="hacked by d4sher" href="javascript:alert('xss')">*you*</a>
+<a name="hacked by d4sher'onclick=alert(123)" href="javascript:alert('xss')">*you*</a>
