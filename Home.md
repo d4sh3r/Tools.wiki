@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<BODY ONLOAD=alert('XSS')>
+<LINK REL="stylesheet" HREF="http://xss.rocks/xss.css">
