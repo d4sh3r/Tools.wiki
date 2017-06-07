@@ -4,7 +4,4 @@
 
 <</p>
 </div><div>>
-<A »
-HREF="javascript:document.lo »
-cation='http://www.google.co »
-m/'">XSS</A>
+<A HREF="javascript:document.location='http://www.google.com/'">XSS</A>
