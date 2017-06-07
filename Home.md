@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<a name="hacked by d4sher\"\onclick=\"alert(123)" href="javascript:alert('xss')">*you*</a>
+<IMG SRC="jav&#x0A;ascript:alert('XSS');">
