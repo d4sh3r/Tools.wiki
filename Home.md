@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<IMG SRC="jaVaScriPt:alErt('XSS');">
+<IMG SRC="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg">
