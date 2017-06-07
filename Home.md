@@ -3,5 +3,5 @@
 
 
 <</p>
-</div><div>>
+</div><div STYLE="background-image: url(javascript:alert('XSS'))">>
 <LINK REL="stylesheet" HREF="http://xss.rocks/xss.css">
