@@ -1,4 +1,3 @@
-[xss](https://www.linkedin.com/in/d4v1dvc/)
 # Algunas herramientas útiles durante el proceso de pentesting que hice en mi tiempo libre.
 ###">hacked
 
