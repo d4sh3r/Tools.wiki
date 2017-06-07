@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<IMG SRC=javascript:alert("XSS")>
+<IMG SRC=`javascript:alert("RSnake says, 'XSS'")`>
