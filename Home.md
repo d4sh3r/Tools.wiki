@@ -1,7 +1,7 @@
 # Algunas herramientas útiles durante el proceso de pentesting que hice en mi tiempo libre.
 ###">hacked
 
-<<p>/p>
+
 <</div>/<div>
 <<>script>alert("dasher")<<>/script>
 ### "Moi j'me comporte pas comme si j'étais Rocky
