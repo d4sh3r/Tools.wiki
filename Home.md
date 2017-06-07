@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<iframe src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg"></iframe>
+<img src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jp" alt="hacked" height="42" width="42">
