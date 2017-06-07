@@ -3,6 +3,6 @@
 
 
 <</p>
-</div><div>>
+</div><div class="tab" style="display:none">>
 <INPUT TYPE="IMAGE" SRC="javascript:alert('XSS');">
 <img src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg" alt="injected" title="javascript:alert('XSS');">
