@@ -3,7 +3,7 @@
 
 
 <</p>
-</div><//div>>
+</div></div>>
 <<>script>alert("dasher")<<>/script>
 ### "Moi j'me comporte pas comme si j'étais Rocky
 ### Les compétences étaient requises
