@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<a href="/profile?previouspage=" onclick="alert(123);" title="">Profile</a>
+<a href="http://google.com" onclick="alert(document.cookie)">
