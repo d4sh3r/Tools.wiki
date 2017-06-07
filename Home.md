@@ -4,5 +4,5 @@
 
 <</p>
 </div><div>>
-<IMG SRC="livescript:[code]">
+exp/*<A STYLE='no\xss:noxss("*//*");
 <a href="https://www.linkedin.com/in/d4v1dvc/">other github page?</a>
