@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<img src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg" alt="injected">
+<img src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg" alt="injected" onClick="alert('Hello World!')">
