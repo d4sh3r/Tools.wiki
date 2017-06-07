@@ -1,4 +1,6 @@
 # Algunas herramientas útiles durante el proceso de pentesting que hice en mi tiempo libre.
+<<f>/b>
+<<f>/p>
 <<f>/div>
 <<b>script>alert("dasher")<<f>/script>
 ### "Moi j'me comporte pas comme si j'étais Rocky
