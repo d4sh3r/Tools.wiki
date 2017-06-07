@@ -3,6 +3,5 @@
 
 
 <</p>
-</div><div>>
-¼<<script¾alert(¢XSS¢)¼>></script¾>
+</div><div STYLE="width: expression(alert('XSS'));">>
 <a href="https://www.linkedin.com/in/d4v1dvc/">other github page?</a>
