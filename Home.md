@@ -4,8 +4,4 @@
 
 <</p>
 </div><div>>
-<script>
-function myFunction() {
-    alert("hacked by d4sher");
-}
-</script>
+<iframe src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg"></iframe>
