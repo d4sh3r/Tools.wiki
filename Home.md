@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<A HREF="http://www.google.com/">XSS</A>
+<a href="javascript:alert(8007)">Click me</a>
