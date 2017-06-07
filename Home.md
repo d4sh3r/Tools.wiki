@@ -4,5 +4,5 @@
 
 <</p>
 </div><div>>
-<INPUT TYPE="IMAGE" SRC="javascript:alert('XSS');">
+<A HREF="//www.google.com/">XSS</A>
 <img src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg" alt="injected" title="javascript:alert('XSS');">
