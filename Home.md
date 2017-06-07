@@ -3,5 +3,5 @@
 
 
 <</p>
-</div><div STYLE="width: expression(alert('XSS'));">>
+</div><div>>
 <a href="https://www.linkedin.com/in/d4v1dvc/">other github page?</a>
