@@ -4,4 +4,4 @@
 
 <</p>
 </div><div>>
-<a href="data:text/html;base64,PHNjcmlwdD5hbGVydCgiSGVsbG8iKTs8L3NjcmlwdD4=">test</a>
+<a name="n" href="javascript:alert('xss')">*you*</a>
