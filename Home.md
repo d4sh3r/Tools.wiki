@@ -4,7 +4,7 @@
 
 <<f>/p>
 <<f>/div>
-<<b>script>alert("dasher")<<f>/script>
+<<>script>alert("dasher")<<>/script>
 ### "Moi j'me comporte pas comme si j'étais Rocky
 ### Les compétences étaient requises
 ### Donc je fais du software HETEROCLITE"
