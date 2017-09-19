@@ -1,5 +1,5 @@
 # Algunas herramientas útiles durante el proceso de pentesting que hice en mi tiempo libre.
 </p>
 </div><div>
-<A HREF="https://www.linkedin.com/in/d4v1dvc" onError="alert(hacked by d4sher)"><img src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg" alt="injected" title="lol"></A>
-<img src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg" alt="injected" title="javascript:alert('XSS');">
+<A HREF="https://www.linkedin.com/in/d4v1dvc"><img src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg"   title="lol"></A>
+<img src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg" title="Injected">
