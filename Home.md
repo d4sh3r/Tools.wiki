@@ -2,4 +2,3 @@
 </p>
 </div><div>
 <A HREF="https://www.linkedin.com/in/d4v1dvc"><img src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg"   title="lol"></A>
-<img src="https://i.ytimg.com/vi/BQCFKh-i33c/maxresdefault.jpg" title="Injected">
